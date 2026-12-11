@@ -15,7 +15,7 @@
     "ui": "workspace:*"
   },
   "devDependencies": {
-    "@babel/core": "7.29.17",
+    "@babel/core": "8.1.7",
     "@types/node": "18.19.130",
     "@types/react": "18.3.32",
     "eslint": "8.57.1",
